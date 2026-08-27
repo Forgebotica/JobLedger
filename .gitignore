@@ -1,0 +1,8 @@
+# Release binaries are attached to GitHub Releases, never committed
+*.exe
+*.msi
+*.zip
+*.blockmap
+
+# Local working notes, not part of the published repo
+release-body-*.md
