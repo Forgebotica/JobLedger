@@ -100,8 +100,6 @@ The source isn't public. This repository exists to distribute the installer, tra
 
 Open an [issue](https://github.com/Forgebotica/JobLedger/issues) or email cosmin@forgebotica.com.
 
-If you try it, tell me what breaks.
-
 ---
 
 Built by [Cosmin](https://www.linkedin.com/in/cosmin-c/) at [Forgebotica](https://forgebotica.com).
